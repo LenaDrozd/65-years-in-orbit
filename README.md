@@ -8,15 +8,15 @@ An interactive, Russian/English scroll-driven story about people in orbital flig
 
 Screenshots show the English interface. Open the [interactive story](https://lenadrozd.github.io/65-years-in-orbit/) to explore in English or Russian.
 
-[![Stars grouped by year and spacecraft of first orbital flight](docs/years.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+<a href="https://lenadrozd.github.io/65-years-in-orbit/"><img src="docs/years.webp" width="67%" alt="Stars grouped by year and spacecraft of first orbital flight"></a>
 
 First orbital flights by year and spacecraft.
 
-[![Stars grouped by country at the time of first orbital flight](docs/countries.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+<a href="https://lenadrozd.github.io/65-years-in-orbit/"><img src="docs/countries.webp" width="67%" alt="Stars grouped by country at the time of first orbital flight"></a>
 
 People in orbit, grouped by country.
 
-[![Calendar of the number of people in orbit each day](docs/calendar.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+<a href="https://lenadrozd.github.io/65-years-in-orbit/"><img src="docs/calendar.webp" width="67%" alt="Calendar of the number of people in orbit each day"></a>
 
 Daily human presence in orbit, from 1961 onward.
 

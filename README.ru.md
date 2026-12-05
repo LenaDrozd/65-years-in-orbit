@@ -8,15 +8,15 @@
 
 На скриншотах показан английский интерфейс. Откройте [интерактивную историю](https://lenadrozd.github.io/65-years-in-orbit/), чтобы изучить её на русском или английском языке.
 
-[![Звёзды по годам и кораблям первого орбитального полёта](docs/years.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+<a href="https://lenadrozd.github.io/65-years-in-orbit/"><img src="docs/years.webp" width="67%" alt="Звёзды по годам и кораблям первого орбитального полёта"></a>
 
 Первые орбитальные полёты по годам и кораблям.
 
-[![Звёзды по странам на момент первого орбитального полёта](docs/countries.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+<a href="https://lenadrozd.github.io/65-years-in-orbit/"><img src="docs/countries.webp" width="67%" alt="Звёзды по странам на момент первого орбитального полёта"></a>
 
 Люди на орбите, сгруппированные по странам.
 
-[![Календарь числа людей на орбите по дням](docs/calendar.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+<a href="https://lenadrozd.github.io/65-years-in-orbit/"><img src="docs/calendar.webp" width="67%" alt="Календарь числа людей на орбите по дням"></a>
 
 Ежедневное присутствие людей на орбите с 1961 года.
 
