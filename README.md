@@ -4,6 +4,22 @@
 
 An interactive, Russian/English scroll-driven story about people in orbital flight: first flights and spacecraft, gender, occupations, countries, accumulated flight time, destinations and daily human presence. The date picker and the final crew list show a fixed historical snapshot, not live data.
 
+## Preview
+
+Screenshots show the English interface. Open the [interactive story](https://lenadrozd.github.io/65-years-in-orbit/) to explore in English or Russian.
+
+[![Stars grouped by year and spacecraft of first orbital flight](docs/years.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+
+First orbital flights by year and spacecraft.
+
+[![Stars grouped by country at the time of first orbital flight](docs/countries.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+
+People in orbit, grouped by country.
+
+[![Calendar of the number of people in orbit each day](docs/calendar.webp)](https://lenadrozd.github.io/65-years-in-orbit/)
+
+Daily human presence in orbit, from 1961 onward.
+
 ## Viewing
 
 Open the [GitHub Pages site](https://lenadrozd.github.io/65-years-in-orbit/) or open [index.html](index.html) locally in a modern browser with JavaScript enabled. The accelerated page embeds its styles, scripts, fonts, images and visualization data. No installation is needed for viewing.
@@ -15,6 +31,7 @@ index.html       # accelerated page
 README.md
 README.ru.md
 DATA_USED.ru.md
+docs/            # preview screenshots
 ```
 
 GitHub Pages deployments may take time to update after a change.
